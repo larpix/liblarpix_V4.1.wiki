@@ -1,5 +1,5 @@
 # The 0.1.0 upgrade
-The 0.1.0 daq software fixes a critical bug in which some packets were being replaced by earlier packets. Additionally, it enables unambiguous use of the 4 io channels. There were also a few logic issues in the data server that introduced timing uncertainties between io channels that has now been fixed. It also implements a more comprehensive and extendable data-server messaging format that is used by larpix-control v2.3.0.
+The 0.1.0 daq software fixes a critical bug in which some packets were being replaced by earlier packets. Additionally, it enables unambiguous use of the 4 io channels. There were also a few logic issues in the data server that introduced timing uncertainties between io channels that has now been fixed. Finally, this implements a more comprehensive and extendable data-server messaging format that is used by larpix-control v2.3.0.
 
 **Note:** *You must upgrade to larpix-control v2.3.0 if you want to make use of this upgrade!*
 
