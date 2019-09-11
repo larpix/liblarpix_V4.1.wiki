@@ -19,7 +19,7 @@ git clone https://github.com/larpix/liblarpix_V4.1.git
 
  2. copy upgrade files to daq board
 ```
-scp -r liblarpix_v4.1/firmware/* ubuntu@<daq board address>:~/
+scp -r liblarpix_V4.1/firmware/* ubuntu@<daq board address>:~/
 rm -r liblarpix_v4.1
 ```
 
